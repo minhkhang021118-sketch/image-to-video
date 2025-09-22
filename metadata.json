@@ -1,0 +1,6 @@
+{
+  "name": "Image to Video AI",
+  "description": "Bring your static images to life. Generate a video from an image using a text prompt, or upload your own image to animate.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
